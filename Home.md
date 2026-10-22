@@ -1,1 +1,1 @@
-H09 A-control wiki fixture. Researcher-owned test content only. [A-owner-control] [H09-fresh-contract]
+H09 A-control wiki fixture. Researcher-owned test content only. [A-owner-control]
